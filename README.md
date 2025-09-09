@@ -11,4 +11,3 @@ En esta clase aprenderás:
 2. Integración en proyectos completos.
 3. Validación de código y testing básico.
 4. Reflexión final sobre el rol de la IA en el desarrollo.
-
