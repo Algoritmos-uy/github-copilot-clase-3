@@ -1,10 +1,10 @@
-## Prompt html
+
+# Prompt html
 
 Crear un documento html que contenga header, main y footer.
 header debe contener un tiulo h1 y una lista ul con 4 items numerados de 1 a 4.
 dentro de main debe contener un titulo h1 generico y 4 divs
 footer debe contener un texto con simbolo de copy algoritmos.uy  2025  
-
 
 ## Promt CSS
 
